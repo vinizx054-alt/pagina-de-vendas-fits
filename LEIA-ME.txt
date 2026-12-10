@@ -1,0 +1,8 @@
+PAGINA DE VENDAS - RECEITAS FIT GOSTOSAS E FACEIS
+
+Arquivo principal: index.html (e a pagina de vendas completa).
+
+Para ver no computador: de dois cliques no index.html (abre no navegador).
+Para editar no VS Code: Arquivo > Abrir Pasta > escolha esta pasta.
+
+Para colocar no ar: arraste esta pasta no Netlify Drop (app.netlify.com/drop).
